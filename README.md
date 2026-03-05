@@ -2,6 +2,10 @@
 
 An unofficial Model Context Protocol (MCP) server that provides AI assistants with access to World Cube Association (WCA) speedcubing data.
 
+<a href="https://glama.ai/mcp/servers/@YuchengMaUTK/unofficial-wca-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@YuchengMaUTK/unofficial-wca-mcp-server/badge" alt="Unofficial WCA Server MCP server" />
+</a>
+
 ## Overview
 
 This unofficial WCA MCP Server enables AI assistants to answer questions about speedcubing, including:
