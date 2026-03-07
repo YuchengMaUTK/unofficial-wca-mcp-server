@@ -11,22 +11,20 @@ Copy the contents of `claude_desktop_config.json` to your Claude Desktop configu
 
 ## Other MCP Clients
 
-For other MCP clients, use the command:
+For other MCP clients, use to the `uv` executed command:
 
 ```bash
-wca-mcp-server
+uv run wca_mcp_server
 ```
 
-Or if installed in development mode:
+Or execute python directly in the virtual environment:
 
 ```bash
-python -m wca_mcp_server
+path/to/.venv/Scripts/python.exe -m wca_mcp_server
 ```
 
 ## Environment Variables
 
-You can customize the server behavior with these environment variables:
+The server's behavior is managed automatically, but FastMCP supports standard logging directives such as:
 
-- `WCA_CACHE_TTL`: Cache time-to-live in seconds (default: 3600)
-- `WCA_LOG_LEVEL`: Logging level - DEBUG, INFO, WARNING, ERROR (default: INFO)
-- `WCA_API_TIMEOUT`: API request timeout in seconds (default: 30)
+- `FAST_MCP_LOG_LEVEL`: Logging level - DEBUG, INFO, WARNING, ERROR
