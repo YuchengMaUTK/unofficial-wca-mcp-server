@@ -1,10 +1,10 @@
-# Unofficial WCA MCP Server (非官方 WCA MCP 服务器)
+# Unofficial WCA MCP Server
 
 [English](#english) | [中文](#中文)
 
 ---
 
-<h2 id="english">🇬🇧 English</h2>
+<h2 id="english">English</h2>
 
 An unofficial Model Context Protocol (MCP) server for World Cube Association (WCA) data.
 
@@ -33,6 +33,16 @@ The server exposes the following MCP tools for LLM use:
 - `search_competitions`: Search for competitions by name, country (ISO2), or date range.
 - `get_competition_by_id`: Retrieve full metadata for a specific competition.
 - `get_competition_results`: Get the results of a competition, optionally filtered by event ID.
+
+### 💡 Example Prompts
+
+Here are some examples of what you can ask Claude when this MCP server is connected:
+
+- *"How are the rubik's cube competition results for Yucheng Ma?"*
+- *"Who holds the current world record for 3x3 blindfolded?"*
+- *"When and where is the next WCA competition in Germany?"*
+- *"What are the personal records for WCA ID 2015KLEE01 across all events?"*
+- *"Can you show me the podium results for the Rubik's WCA World Championship 2023?"*
 
 ### 📦 Installation
 
@@ -73,7 +83,7 @@ Add the following inside your `mcpServers` object:
 
 ---
 
-<h2 id="中文">🇨🇳 中文</h2>
+<h2 id="中文">中文</h2>
 
 一个用于获取世界魔方协会 (WCA) 数据的非官方模型上下文协议 (MCP) 服务器。
 
@@ -102,6 +112,16 @@ Add the following inside your `mcpServers` object:
 - `search_competitions`：按名称、国家/地区 (ISO2) 或日期范围搜索比赛。
 - `get_competition_by_id`：检索特定比赛的完整元数据。
 - `get_competition_results`：获取比赛结果，可选择按项目 ID 过滤。
+
+### 💡 提问示例
+
+下面展示了在连接此 MCP 服务器后，你可以向 Claude 提问的一些示例：
+
+- *"Yucheng Ma 选手的魔方比赛成绩怎么样？"*
+- *"目前三阶盲拧的世界纪录保持者是谁？"*
+- *"德国下一场 WCA 比赛是什么时候，在哪里举办？"*
+- *"WCA ID 为 2015KLEE01 的选手在所有项目中的个人最好成绩是什么？"*
+- *"你能帮我查一下 2023 年 WCA 世界锦标赛的领奖台结果吗？"*
 
 ### 📦 安装
 
