@@ -5,35 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-03-07
+
+### Added
+- **Official API Migration**: Completely rewrote the MCP server to source data directly from the Official WCA v0 API (`https://www.worldcubeassociation.org/api/v0/`). This resolves stability and uptime issues caused by the previous unofficial API.
+- **FastMCP Integration**: Migrated the server architecture to use `fastmcp`, significantly improving speed, reliability, and modern MCP protocol compatibility.
+- **UV Package Management**: Switched the project structure to use `uv` for lightning-fast Python dependency management.
+- Re-implemented core API tools: `get_wca_countries`, `get_person_by_wca_id`, `search_persons`, `get_records`, `search_competitions`, `get_competition_by_id`, and `get_competition_results`.
+
+### Removed
+- Removed unstructured/unstable data points that were uniquely provided by the old third-party API but not officially supported by the WCA.
+- Removed championship-specific scraping tools in favor of standardized competition searches.
+
 ## [0.1.0] - 2024-09-18
 
 ### Added
-- Initial release of WCA MCP Server
-- FastMCP 2.0 based Model Context Protocol server
-- Comprehensive WCA data access through static API
-- Reference data tools (events, countries, continents)
-- Competition search and details tools
-- Competitor profile lookup by WCA ID
-- World and regional rankings by event
-- Competition results with intelligent filtering
-- Championship search and details
-- Smart result filtering for LLM-friendly responses
+- Initial release of Unofficial WCA MCP Server
+- Based on an unofficial 3rd-party WCA API dataset
+- Basic tools for competition search, competitor profiles, and global rankings
 - Configurable caching and logging
-- Complete type hints and error handling
-
-### Features
-- **11 MCP tools** for comprehensive WCA data access
-- **Intelligent result filtering** - defaults to Final round only for better LLM processing
-- **99.7% size reduction** for competition results (522KB → 1.6KB for Final round)
-- **Flexible parameters** for round filtering, result limits, and detail levels
-- **Backward compatibility** - can still access all rounds when needed
-- **Production ready** with proper error handling and logging
-- **Easy installation** via pip/uv with CLI entry point
-
-### Technical Details
-- Built with FastMCP 2.0 for modern MCP protocol support
-- Uses httpx for async HTTP requests with connection pooling
-- Pydantic models for data validation and serialization
-- Comprehensive error handling with user-friendly messages
-- Configurable via environment variables
-- Full type hints for better development experience
+- Built using the standard MCP python SDK
